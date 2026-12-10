@@ -2,6 +2,19 @@
 
 Click a link to download. **Silent** = add a TikTok sound in the app. **With sound** = Edits/Meta songs baked in (TikTok may mute these).
 
+## silent — NEW Dec 11–15 batch (pink/red/purple, colour-fixed)
+
+- [Burgundy-Ideas.mp4](https://github.com/iPhone-walls/iphone-walls-media/raw/main/reels-all/silent/Burgundy-Ideas.mp4)
+- [Cherry-Red-Ideas.mp4](https://github.com/iPhone-walls/iphone-walls-media/raw/main/reels-all/silent/Cherry-Red-Ideas.mp4)
+- [Midnight-Purple-Ideas.mp4](https://github.com/iPhone-walls/iphone-walls-media/raw/main/reels-all/silent/Midnight-Purple-Ideas.mp4)
+- [Pink-Aesthetic-Part-12.mp4](https://github.com/iPhone-walls/iphone-walls-media/raw/main/reels-all/silent/Pink-Aesthetic-Part-12.mp4)
+- [Pink-Aesthetic-Part-13.mp4](https://github.com/iPhone-walls/iphone-walls-media/raw/main/reels-all/silent/Pink-Aesthetic-Part-13.mp4)
+- [Pink-Aesthetic-Part-14.mp4](https://github.com/iPhone-walls/iphone-walls-media/raw/main/reels-all/silent/Pink-Aesthetic-Part-14.mp4)
+- [Pink-Aesthetic-Part-15.mp4](https://github.com/iPhone-walls/iphone-walls-media/raw/main/reels-all/silent/Pink-Aesthetic-Part-15.mp4)
+- [Ruby-Love-Ideas.mp4](https://github.com/iPhone-walls/iphone-walls-media/raw/main/reels-all/silent/Ruby-Love-Ideas.mp4)
+- [Soft-Pink-Ideas.mp4](https://github.com/iPhone-walls/iphone-walls-media/raw/main/reels-all/silent/Soft-Pink-Ideas.mp4)
+- [Strawberry-Coquette-Ideas.mp4](https://github.com/iPhone-walls/iphone-walls-media/raw/main/reels-all/silent/Strawberry-Coquette-Ideas.mp4)
+
 ## silent — NEW Dec 8–12 batch
 
 - [Blue-Storybook-Ideas.mp4](https://github.com/iPhone-walls/iphone-walls-media/raw/main/reels-all/silent/Blue-Storybook-Ideas.mp4)
